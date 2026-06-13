@@ -1,0 +1,10 @@
+title       = "cmu"
+baseURL     = "https://cmu15445-cli.tamnd.com/"
+description = "Browse CMU 15-445 Database Systems course content"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/cmu15445-cli"
